@@ -1,4 +1,4 @@
-# Codebase-AST-Repo-Assistant-core-
+# Codebase-AST-Repo-Assistant-core
 an AST-aware code intelligence engine that runs on a RAG pipeline as its core. It parses a repository into functions and classes, maps how they call and import each other, and lets you ask where logic lives or how modules connect, with answers cited to exact files and lines.
 
 
